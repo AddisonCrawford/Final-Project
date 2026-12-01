@@ -1,3 +1,26 @@
-# Final
+Title: 
+Love Changes like Flowers
 
+Description: 
+An interactive archive about different statistics in relationships to bond with the user so they don't feel alone about their own. You can combine or release the petals to see what can apply to you.
+
+Meaningful Interactions:
+Audio - Music Plays on first click
+Keys 1-8 plucks flowers
+Key 0 Reloads
+Drag plucks flowers
+2 buttons for choices
+Touch on Mobile plucks flowers
+
+Concept:
+This website is an interactive achieve of information about common U.S. relationships. I wanted a safe space for people who feel this they have a hard time in their relationship and want to not feel alone. The website has different petals that once plucked shows statistics. At the bottom there are two choices, if you pick keeping the petal the background will double in petals showing your showing your own feelings, if you pick to let it go you half the petals to shows you don't need it. In the end there's a small text to show it's okay to feel like their situation is hard and that they are not alone.
+
+Tools:
+CSS, HTML, Javascript and Soundly were all used for audio and coding.
+
+Credits:
+Audio from Soundly (marked as free to use)
+Images created by me
+
+AI Use Note
 In my project I referred to the Visual Studio built in chat to help me trouble shoot how to rotate the flower and explain to me how to duplicate or half the background flowers. I listened to its feedback and adapted it to my project.
