@@ -1,0 +1,242 @@
+html, body {
+    margin: 0;
+}
+
+/* Page layout */
+body {
+    box-sizing: border-box;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    padding: 16px;
+    color: #fffade;
+    background: #000;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    isolation: isolate;
+}
+
+h1, .instructions, .actions, .flower {
+    position: relative;
+    z-index: 1;
+}
+
+h1 {
+    margin: 0;
+    font-size: 48px;
+}
+
+.final-message {
+    font-size: 64px;
+}
+
+.instructions {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin: auto;
+}
+
+.instructions p {
+    margin: 0;
+}
+
+/* Buttons */
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    width: 100%;
+    max-width: 515px;
+}
+
+.action-button {
+    flex: 1 1 190px;
+    padding: 12px 18px;
+    border: 2px solid #fffade;
+    border-radius: 8px;
+    font: inherit;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.send-free {
+    color: #000;
+    background: #fffade;
+}
+
+.send-free:hover {
+    background: #ed8f37;
+}
+
+.keep-close {
+    color: #fffade;
+    background: transparent;
+}
+
+.keep-close:hover {
+    color: #000;
+    background: #fffade;
+}
+
+.action-button:focus-visible {
+    outline: 3px solid #ffe9b6;
+    outline-offset: 3px;
+}
+
+.action-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.send-free:disabled:hover {
+    background: #fffade;
+}
+
+.keep-close:disabled:hover {
+    color: #fffade;
+    background: transparent;
+}
+
+/* Floating images */
+.floating-container {
+    position: fixed;
+    z-index: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.floating {
+    position: absolute;
+    top: 0;
+    animation: floating 8s linear infinite;
+}
+
+@keyframes floating {
+    from { transform: translateY(-10vh); }
+    to { transform: translateY(110vh); }
+}
+
+/* Flower */
+.flower {
+    width: 560px;
+    height: 560px;
+    max-width: 90vw;
+    max-height: 90vw;
+    flex-shrink: 0;
+}
+
+.petal, .center, .petal-lines {
+    position: absolute;
+    left: 50%;
+}
+
+.petal, .center {
+    top: 50%;
+    object-fit: contain;
+}
+
+.petal {
+    width: 46%;
+    height: 66%;
+    margin: -33% 0 0 -23%;
+    transform: rotate(var(--angle)) translateY(-40%);
+    animation: orbit 90s linear infinite;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+}
+
+.petal:active {
+    cursor: grabbing;
+}
+
+.petal.dropped {
+    z-index: 20;
+    transform: rotate(90deg) scale(2);
+    animation: none;
+    transition: left 0.5s ease, top 0.5s ease, transform 0.5s ease;
+}
+
+@keyframes orbit {
+    from { transform: rotate(var(--angle)) translateY(-40%); }
+    to { transform: rotate(calc(var(--angle) + 360deg)) translateY(-40%); }
+}
+
+.center {
+    z-index: 10;
+    width: 44%;
+    height: 60%;
+    margin: -30% 0 0 -22%;
+}
+
+.petal-lines {
+    top: calc(50% + 6px);
+    z-index: 30;
+    width: 80%;
+    max-height: 60%;
+    overflow-y: auto;
+    transform: translate(-50%, -50%);
+}
+
+.petal-line {
+    margin: 8px 0 0;
+    color: #000;
+    font-size: 20px;
+}
+
+/* Smaller screens */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .flower {
+        width: 75vw;
+        height: 75vw;
+        max-width: none;
+        max-height: none;
+    }
+
+    .actions {
+        max-width: 384px;
+    }
+
+    .petal-lines {
+        width: 90%;
+    }
+}
+
+/* Short screens */
+@media (max-height: 650px) {
+    body {
+        justify-content: flex-start;
+    }
+
+    .flower {
+        width: 70vw;
+        height: 70vw;
+        max-width: 400px;
+        max-height: 400px;
+    }
+}
+
+/* Respect the device's reduced-motion setting */
+@media (prefers-reduced-motion: reduce) {
+    .floating, .petal {
+        animation: none;
+    }
+
+    .petal.dropped {
+        transition: none;
+    }
+}
