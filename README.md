@@ -5,12 +5,12 @@ Description:
 An interactive archive about different statistics in relationships to bond with the user so they don't feel alone about their own. You can combine or release the petals to see what can apply to you.
 
 Meaningful Interactions:
-Audio - Music Plays on first click
-Keys 1-8 plucks flowers
-Key 0 Reloads
-Drag plucks flowers
-2 buttons for choices
-Touch on Mobile plucks flowers
+Audio - Music Plays on first click : Allows a fun intro to each start
+Keys 1-8 plucks flowers : Accessible for non-mouse users
+Key 0 Reloads : Alternative options for reloading
+Drag plucks flowers : Plays with the "Love me Love me not" phrase. Allows a fun comfort
+2 buttons for choices : Clear messages and works for both mobile and pc
+Touch on Mobile plucks flowers : Accessible for non-pc users
 
 Concept:
 This website is an interactive achieve of information about common U.S. relationships. I wanted a safe space for people who feel this they have a hard time in their relationship and want to not feel alone. The website has different petals that once plucked shows statistics. At the bottom there are two choices, if you pick keeping the petal the background will double in petals showing your showing your own feelings, if you pick to let it go you half the petals to shows you don't need it. In the end there's a small text to show it's okay to feel like their situation is hard and that they are not alone.
