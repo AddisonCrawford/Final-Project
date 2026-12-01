@@ -15,6 +15,9 @@ Touch on Mobile plucks flowers
 Concept:
 This website is an interactive achieve of information about common U.S. relationships. I wanted a safe space for people who feel this they have a hard time in their relationship and want to not feel alone. The website has different petals that once plucked shows statistics. At the bottom there are two choices, if you pick keeping the petal the background will double in petals showing your showing your own feelings, if you pick to let it go you half the petals to shows you don't need it. In the end there's a small text to show it's okay to feel like their situation is hard and that they are not alone.
 
+Course Inspiration:
+Besides the textbook reading, which did help a lot in this project, I was inspired by the courses Interactive Poem and randomizer generator sections during class. The falling petals in the background reflect the randomizer as each time you load in it'll automatically display between 20 - 40 starter petals and the Interactive Poem modules had inspired me to move around pieces like the main petals.
+
 Tools:
 CSS, HTML, Javascript and Soundly were all used for audio and coding.
 
