@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <title>Love Changes like Flowers</title>
+    <script src="assets/js/main.js" defer></script>
+</head>
+
+<body>
+    <!-- Frame -->
+    <div class="floating-container" aria-hidden="true"></div>
+    <audio id="background-audio" src="assets/img/intro.wav"></audio>
+
+    <!-- Text -->
+    <h1>Love Changes like Flowers</h1>
+    <div class="instructions">
+        <p>Click and Drag, keys 1-8 to move petals to the center</p>
+        <p>Press 0 or reload to restart</p>
+    </div>
+
+    <h1 class="final-message" hidden>100% of relationships are unqiue. It's okay to fear your relationship if hard. Know yourself and see how to understand you and your partner.</h1>
+
+    <!-- Flower images -->
+    <div class="flower" aria-label="Flower">
+        <!-- The angle places each petal around the flower center. -->
+        <img class="petal" src="assets/img/petal.png" alt="" style="--angle: 0deg">
+        <img class="petal" src="assets/img/petal.png" alt="" style="--angle: 45deg">
+        <img class="petal" src="assets/img/petal.png" alt="" style="--angle: 90deg">
+        <img class="petal" src="assets/img/petal.png" alt="" style="--angle: 135deg">
+        <img class="petal" src="assets/img/petal.png" alt="" style="--angle: 180deg">
+        <img class="petal" src="assets/img/petal.png" alt="" style="--angle: 225deg">
+        <img class="petal" src="assets/img/petal.png" alt="" style="--angle: 270deg">
+        <img class="petal" src="assets/img/petal.png" alt="" style="--angle: 315deg">
+        <img class="center" src="assets/img/center.png" alt="Flower center">
+        <!-- Show a fact when its petal reaches the center. -->
+        <div class="petal-lines" aria-live="polite">
+            <h2 class="petal-line" id="petal-line-1" hidden>33% of people fear about being alone in relationsships</h2>
+            <h2 class="petal-line" id="petal-line-2" hidden>Communication is known as the most important aspect of a relationship</h2>
+            <h2 class="petal-line" id="petal-line-3" hidden>Not all relationsships need to be a "Love at first sight" moment</h2>
+            <h2 class="petal-line" id="petal-line-4" hidden>Not all relationships are perfect</h2>
+            <h2 class="petal-line" id="petal-line-5" hidden>52% of people feel like the're not enough</h2>
+            <h2 class="petal-line" id="petal-line-6" hidden>82% of couples enjoy daily check ins</h2>
+            <h2 class="petal-line" id="petal-line-7" hidden>More than half of every relationships ends</h2>
+            <h2 class="petal-line" id="petal-line-8" hidden>People in healthy relationships have better mental health</h2>
+        </div>
+    </div>
+
+    <!-- Buttons -->
+    <div class="actions">
+        <button class="action-button send-free" id="send-free" type="button" disabled>Send the Petal Free</button>
+        <button class="action-button keep-close" id="keep-close" type="button" disabled>Keep it Close</button>
+    </div>
+
+
+</body>
+</html>
